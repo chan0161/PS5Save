@@ -142,7 +142,7 @@ along with this program; see the file COPYING. If not, see
 #define SLICE_SEC     10      /* wake-up granularity while waiting */
 #endif
 #ifndef LOCK_PORT
-#define LOCK_PORT     9055    /* loopback port used to detect/replace a running instance */
+#define LOCK_PORT     9057    /* loopback port used to detect/replace a running instance */
 #endif
 #define MISSING_TRIES 6       /* conf missing this many slices in a row -> notify */
 #define MAX_SEEN      256
